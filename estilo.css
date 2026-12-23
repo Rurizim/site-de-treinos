@@ -8,7 +8,11 @@
 body {
     display: flex; /*deixa as informações flexiveis, empilhado ao lado esquerdo uma da outra*/
     flex-direction: column; /* altera eixo de direção*/
-    justify-content: center;
+    justify-content: center; /* alinha os elementos horizontalmente*/
     align-items: center; /*alinha transversalmented*/
     
+}
+
+.tabela{
+    border: 5;
 }

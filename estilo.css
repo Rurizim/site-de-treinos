@@ -1,3 +1,14 @@
-#conteudo {
-     
+/* RESET BÁSICO */
+* {
+    margin : 0; /*margem externa*/
+    padding: 0; /*margem interna*/
+    box-sizing: border-box; /*facilita o calculo de margens*/
+}
+
+body {
+    display: flex; /*deixa as informações flexiveis, empilhado ao lado esquerdo uma da outra*/
+    flex-direction: column; /* altera eixo de direção*/
+    justify-content: center;
+    align-items: center; /*alinha transversalmented*/
+    
 }
